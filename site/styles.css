@@ -274,3 +274,12 @@ h3 { font-size: 1.125rem; margin: 0 0 8px; }
   .install-steps > li { padding: 18px 18px 18px 64px; }
   .install-steps > li::before { left: 16px; top: 18px; width: 32px; height: 32px; }
 }
+
+/* Video de presentación */
+.video-lead { margin: -8px 0 24px; color: var(--text-muted, inherit); }
+.video-frame { margin: 0; }
+.video-frame video {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: var(--radius); background: var(--surface-low); box-shadow: var(--shadow);
+}
+.video-frame figcaption { margin-top: 10px; font-size: 0.875rem; opacity: 0.75; text-align: center; }
